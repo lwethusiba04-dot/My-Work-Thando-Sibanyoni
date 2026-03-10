@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #a8d5f7;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .quiz-container {
+        background: rgb(142, 196, 253);
+        padding: 20px 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        width: 400px;
+        text-align: center;
+      }
+
+      h1 {
+        margin-bottom: 20px;
+        font-size: 24px;
+        color: #333;
+      }
+
+      #question {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      #answer-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background: #2196f3;
+        color: white;
+        cursor: pointer;
+        transition: background 0.3s;
+      }
+
+      .btn:hover {
+        background: #1976d2;
+      }
+
+      .correct {
+        background-color: #4caf50 !important;
+      }
+
+      .wrong {
+        background-color: #f44336 !important;
+      }
+
+      #result h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="quiz-container">
+      <h1>Quiz App</h1>
+
+<div id="quiz">
+  <div id="timer">Time left: <span id="time">10</span>s</div>
+  <div id="progress"></div>
+  <div id="question"></div>
+  <div id="answer-buttons"></div>
+  <button id="next-btn" class="btn">Next</button>
+</div>
+
+<div id="result" class="hidden">
+  <h2>Your Score: <span id="score"></span></h2>
+  <button id="restart-btn" class="btn">Restart</button>
+</div>
+
+      </div>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
